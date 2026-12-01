@@ -1,0 +1,6 @@
+{
+  "standard": { "username": "standard_user", "password": "secret_sauce" },
+  "locked":   { "username": "locked_out_user", "password": "secret_sauce" },
+  "invalidPassword": { "username": "standard_user", "password": "senha_errada" },
+  "checkoutData": { "firstName": "Maria", "lastName": "Silva", "postalCode": "01001000" }
+}
